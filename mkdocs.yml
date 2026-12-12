@@ -114,4 +114,5 @@ nav:
   - PPUC/DMD:
     - ppuc_dmd/index.md
     - ppuc_dmd/when_things_dont_work.md
+  - Colorization License: colorization_license.md
   - GitHub Repositories: github_repos.md
