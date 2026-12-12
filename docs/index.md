@@ -121,6 +121,12 @@ It uses a ZeDMD for rendering.
 [![Watch the video](https://img.youtube.com/vi/snzCKHoTCRY/hqdefault.jpg)](https://youtu.be/snzCKHoTCRY)
 *Click the image to watch the video on YouTube.*
 
+## PPUC Colorizing DMD
+
+PPUC Colorizing DMD is the editor for Serum colorizations, for Windows, macOS and Linux. It turns frame dumps into
+colorized frames and exports the `.cROMc` that PPUC/DMD, VPX and PPUC play. For more details, visit the
+[Colorizing DMD page](colorizing_dmd/index.md).
+
 ## Other components of the PPUC project
 
 To reach our goals, we contribute to other projects like VPX Standalone, batocera, libdmdutil, libserum etc.
